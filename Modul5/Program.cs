@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Modul5;
+using System;
 using System.Xml.Schema;
 
 public class Program
@@ -11,5 +12,10 @@ public class Program
         int c = 0018;
         Penjumlahan penjumlahan = new Penjumlahan();
         penjumlahan.JumlahTigaAngka(a,b,c);
+
+        SimpleDataBase<string> simpleDataBase = new SimpleDataBase<string>();
+        simpleDataBase.AddNewData("Data Pertama");
+        simpleDataBase.AddNewData("Data Kedua");
+        simpleDataBase.PrintAllData();
     }
 }
